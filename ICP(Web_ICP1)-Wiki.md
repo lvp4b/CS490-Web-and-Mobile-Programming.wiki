@@ -1,5 +1,3 @@
-# ICP (Web ICP 1) Wiki
-
 ## Overview
 An introduction to Github, Github Desktop and Tools, and WebStorm
 
@@ -14,6 +12,10 @@ An introduction to Github, Github Desktop and Tools, and WebStorm
 * Create a branch for repository and make a pull request
 * Create an issue on repository and comment issue on pull request
 * Sync both local repositories with remote repositories. 
+
+### Github Repository
+
+* [https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP1](https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP1)
 
 ## Screenshots
 * Downloaded and Install Webstorm
