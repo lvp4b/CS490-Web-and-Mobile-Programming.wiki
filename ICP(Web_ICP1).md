@@ -17,16 +17,16 @@ An introduction to Github, Github Desktop and Tools, and WebStorm
 
 ## Screenshots
 * Downloaded and Install Webstorm
-<img src="https://i.imgur.com/ZF4cSJo.png?1" width=50% height=50%>
-<img src="https://i.imgur.com/Z3YvqbP.png" width=50% height=50%>
+<img src="https://i.imgur.com/ZF4cSJo.png?1" width=60% height=60%>
+<img src="https://i.imgur.com/Z3YvqbP.png" width=60% height=60%>
 
 * Created Source and Documentation folders on local machine
 
-<img src="https://i.imgur.com/hTOnf9M.png" width=50% height=50%>
+<img src="https://i.imgur.com/hTOnf9M.png" width=60% height=60%>
 
 * Github Desktop
 
-<img src="https://i.imgur.com/Gyl6o8V.pngg" width=50% height=50%>
+<img src="https://i.imgur.com/Gyl6o8V.pngg" width=60% height=60%>
 
 ## Code Snippets
 
