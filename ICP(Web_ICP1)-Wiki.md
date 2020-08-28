@@ -4,14 +4,14 @@ An introduction to Github, Github Desktop and Tools, and WebStorm
 ## Task (How to use it)
 * Install [WebStorm](https://www.jetbrains.com/webstorm/) and [Github Desktop](https://desktop.github.com/) onto local machine
 * Create a repository on [Github]( https://www.github.com)
-* Clone repository to local machine.
+* Clone repository to local machine
 * Create 2 folders named Source and Documentation
 * Add any screenshots of task to Documentation folder and sync to remote repository
 * Create and add an HTML file name "index.html" to Source folder
 * Fork any existing repository (I used a friend's GitHub repository)
 * Create a branch for repository and make a pull request
 * Create an issue on repository and comment issue on pull request
-* Sync both local repositories with remote repositories. 
+* Sync both local repositories with remote repositories.
 
 ### Github Repository
 
