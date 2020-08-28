@@ -1,7 +1,7 @@
 ## Overview
 An introduction to Github, Github Desktop and Tools, and WebStorm
 
-## Task
+## Task (How to use it)
 * Install [WebStorm](https://www.jetbrains.com/webstorm/) and [Github Desktop](https://desktop.github.com/) onto local machine
 * Create a repository on [Github]( https://www.github.com)
 * Clone repository to local machine.
@@ -19,16 +19,18 @@ An introduction to Github, Github Desktop and Tools, and WebStorm
 
 ## Screenshots
 * Downloaded and Install Webstorm
-<img src="https://i.imgur.com/ZF4cSJo.png?1" width=70% height=70%>
-<img src="https://i.imgur.com/Z3YvqbP.png" width=70% height=70%>
+  * Webstorm is free for student use with student email account
+<img src="https://i.imgur.com/ZF4cSJo.png?1" width=65% height=65%>
+<img src="https://i.imgur.com/Z3YvqbP.png" width=65% height=65%>
 
-* Created Source and Documentation folders on local machine
+* Created Source and Documentation folders on local machine by adding new folders
 
-<img src="https://i.imgur.com/hTOnf9M.png" width=70% height=70%>
+<img src="https://i.imgur.com/hTOnf9M.png" width=65% height=65%>
 
 * Github Desktop
-
-<img src="https://i.imgur.com/Gyl6o8V.pngg" width=70% height=70%>
+  * Once you create a repository on Github.com, you can clone the repository by clicking the button and selecting the repository you want to pull
+<img src="https://i.imgur.com/61jO1Ty.png" width=65% height=65%>
+<img src="https://i.imgur.com/Gyl6o8V.png" width=65% height=65%>
 
 ## Code Snippets
 
@@ -46,3 +48,6 @@ An introduction to Github, Github Desktop and Tools, and WebStorm
 </body>
 </html>
 ```
+
+## Useful Links
+* [How to create a Github repository](https://docs.github.com/en/github/getting-started-with-github/create-a-repo)
