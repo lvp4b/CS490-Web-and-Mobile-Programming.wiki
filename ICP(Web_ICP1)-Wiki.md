@@ -32,6 +32,12 @@ An introduction to Github, Github Desktop and Tools, and WebStorm
 <img src="https://i.imgur.com/61jO1Ty.png" width=65% height=65%>
 <img src="https://i.imgur.com/Gyl6o8V.png" width=65% height=65%>
 
+* Fork, Issue, Pull Request of another repository
+
+<img src="https://i.imgur.com/9tEDr6X.png" width=65% height=65%>
+
+<img src="https://i.imgur.com/j7lxnti.png" width=65% height=65%>
+
 ## Code Snippets
 
 * HTML Code
