@@ -30,15 +30,15 @@ An introduction to HTML and CSS
 ## Screen Shots
 
 ### Task 1
-<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Index%20file.png?raw=true" width=65% height=65%>
-<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Web%20page.png?raw=true" width=65% height=65%>
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Index%20file.png?raw=true" width=75% height=75%>
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Web%20page.png?raw=true" width=75% height=75%>
 
 ### Code Snippets
 https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP2/Source/Task%201
 
 ## Task 2
-<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Google%20page%20Webstorm.png?raw=true" width=65% height=65%>
-<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Google%20page.png?raw=true" width=65% height=65%>
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Google%20page%20Webstorm.png?raw=true" width=75% height=75%>
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Google%20page.png?raw=true" width=75% height=75%>
 
 ## Code Snippets
 
@@ -74,7 +74,7 @@ https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP2/S
 ```
 
 ### Task 3
-<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Index%20file.png?raw=true" width=65% height=65%>
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Index%20file.png?raw=true" width=75% height=75%>
 
 ### Code Snippets
 https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP2/Source/Task%203
