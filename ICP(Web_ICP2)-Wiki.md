@@ -74,6 +74,7 @@ https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP2/S
 ```
 
 ### Task 3
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Cube%20Grid.png?raw=true" width=75% height=75%>
 <img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP2/Documentation/Index%20file.png?raw=true" width=75% height=75%>
 
 ### Code Snippets
