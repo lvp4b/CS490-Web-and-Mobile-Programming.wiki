@@ -1,0 +1,69 @@
+## Overview
+This project covers the basics of JavaScript and Bootstrap with RWD (Responsive Web Design)
+
+## Task 1 (JavaScript)
+### For task 1, create the game called Rock-Paper-Scissor
+* Implement Rock-Paper-Scissors using JavaScript
+* Design a basic UI
+* Optional: 
+          * Use a random number generator to determine CPU/Player 2's outcome
+          * Conditional statements to build application
+
+## Task 2 (Bootstrap with RWD)
+### For task 2, replicate similar page to given mockup (images and words of your choice)
+* Download given file and follow TODO instructions in input file.
+* Implement RWD and check for responsiveness (screen size increases or decreases)
+
+## Github Repository
+
+## Screenshot
+
+### Task 1
+<img src="https://i.imgur.com/7u63WjO.png" width=60%>
+<img src="https://i.imgur.com/XKz1Dtq.png" width=60%>
+<img src="https://i.imgur.com/0H9R2SK.png" width=60%>
+
+### Code Snippets
+```
+let score = 0;
+let cpu_score = 0;
+
+const onclick = ({currentTarget}) => {
+    const player = currentTarget.id;
+
+    // returns a random integer from 0 to 2
+    const cpu = ["rock", "paper", "scissor"][Math.floor(Math.random() * 3)];
+
+    const winsAgainst = {rock: "scissor", paper: "rock", scissor: "paper"};
+
+    document.getElementById("cpu_option").src = `images/${cpu}.png`;
+
+    // updates score
+    if (player === cpu) {
+    } else if (winsAgainst[player] === cpu) {
+        score++;
+    } else {
+        cpu_score++;
+    }
+
+    document.getElementById("option").src = `images/${currentTarget.id}.png`;
+    document.getElementById("score").innerText = score.toString();
+    document.getElementById("cpu_score").innerText = cpu_score.toString();
+
+    // reset
+    setTimeout(()=>{
+        document.getElementById("option").src = "images/rocking.gif";
+        document.getElementById("cpu_option").src = "images/rocking.gif";
+    }, 1500);
+};
+
+["rock", "paper", "scissor"].forEach(id => document.getElementById(id).addEventListener("click", onclick));
+
+```
+
+## Task 2
+
+## References and Links
+* https://en.wikipedia.org/wiki/Rock_paper_scissors
+* https://fonts.google.com/
+* Image : [https://pixabay.com/vectors/rock-paper-scissors-game-roshambo-156171/](https://pixabay.com/vectors/rock-paper-scissors-game-roshambo-156171/)
