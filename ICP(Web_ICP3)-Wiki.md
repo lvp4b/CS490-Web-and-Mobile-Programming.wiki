@@ -64,6 +64,44 @@ const onclick = ({currentTarget}) => {
 ```
 
 ## Task 2
+<img src="https://i.imgur.com/r1YzLgL.png" width="75%">
+<img src="https://i.imgur.com/YrkpMU2.png" width="30%">
+<img src="https://i.imgur.com/at7AVx0.png" width="75%">
+
+### Code Snippets
+* Use of container, row and column
+```
+<div class="row">
+        <div class="col">
+            <div class="text">
+                <img src="images/app1.jpg" width="555" height="300">
+                <h3>Weather Station</h3>
+                <p><a href="https://github.com/lvp4b/CS490/wiki/Weather-Station-Wiki">https://github.com/lvp4b/CS490/wiki/Weather-Station-Wik</a></p>
+            </div>
+        </div>
+        <div class="col">
+            <div class="text">
+                <img src="images/app2.png" width="555" height="300">
+                <h3>Audio Detection (ML Model)</h3>
+                <p><a href="https://github.com/lvp4b/CS490/wiki/Audio-Detection-using-ML-model">https://github.com/lvp4b/CS490/wiki/Audio-Detection-using-ML-model</a></p>
+            </div>
+        </div>
+        <div class="col">
+            <div class="text">
+                <img src="images/app3.png" width="555" height="300">
+                <h3>Traffic Light Sensor</h3>
+                <p><a href="https://github.com/lvp4b/CS490/wiki/Traffic-Light-Wiki">https://github.com/lvp4b/CS490/wiki/Traffic-Light-Wiki</a></p>
+            </div>
+        </div>
+        <div class="col">
+            <div class="text">
+                <img src="images/app4.jpg" width="555" height="300">
+                <h3>Ultrasonic Sensor</h3>
+                <p><a href="https://github.com/lvp4b/CS490/wiki/Ultrasonic-Sensor-Wiki">https://github.com/lvp4b/CS490/wiki/Ultrasonic-Sensor-Wiki</a></p>
+            </div>
+        </div>
+    </div>
+```
 
 ## References and Links
 * https://en.wikipedia.org/wiki/Rock_paper_scissors
