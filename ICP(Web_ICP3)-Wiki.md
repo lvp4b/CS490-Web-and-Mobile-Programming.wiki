@@ -1,6 +1,8 @@
 ## Overview
 This project covers the basics of JavaScript and Bootstrap with RWD (Responsive Web Design)
 
+* Download [Bootstrap](https://getbootstrap.com/) or inlude Boostrap from a CDN
+
 ## Task 1 (JavaScript)
 ### For task 1, create the game called Rock-Paper-Scissor
 * Implement Rock-Paper-Scissors using JavaScript
@@ -19,9 +21,9 @@ This project covers the basics of JavaScript and Bootstrap with RWD (Responsive 
 ## Screenshot
 
 ### Task 1
-<img src="https://i.imgur.com/7u63WjO.png" width=60%>
-<img src="https://i.imgur.com/XKz1Dtq.png" width=60%>
-<img src="https://i.imgur.com/0H9R2SK.png" width=60%>
+<img src="https://i.imgur.com/7u63WjO.png" width=75%>
+<img src="https://i.imgur.com/XKz1Dtq.png" width=75%>
+<img src="https://i.imgur.com/0H9R2SK.png" width=75%>
 
 ### Code Snippets
 ```
@@ -66,4 +68,6 @@ const onclick = ({currentTarget}) => {
 ## References and Links
 * https://en.wikipedia.org/wiki/Rock_paper_scissors
 * https://fonts.google.com/
+* https://www.jetbrains.com/webstorm/
+* Task 2 source code provided by lesson
 * Image : [https://pixabay.com/vectors/rock-paper-scissors-game-roshambo-156171/](https://pixabay.com/vectors/rock-paper-scissors-game-roshambo-156171/)
