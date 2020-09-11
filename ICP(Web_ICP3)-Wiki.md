@@ -17,6 +17,7 @@ This project covers the basics of JavaScript and Bootstrap with RWD (Responsive 
 * Implement RWD and check for responsiveness (screen size increases or decreases)
 
 ## Github Repository
+https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP3
 
 ## Screenshot
 
@@ -26,6 +27,8 @@ This project covers the basics of JavaScript and Bootstrap with RWD (Responsive 
 <img src="https://i.imgur.com/0H9R2SK.png" width=75%>
 
 ### Code Snippets
+* https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP3/Source/Task%201
+
 ```
 let score = 0;
 let cpu_score = 0;
@@ -69,6 +72,7 @@ const onclick = ({currentTarget}) => {
 <img src="https://i.imgur.com/at7AVx0.png" width="75%">
 
 ### Code Snippets
+* https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP3/Source/Task%202
 * Use of container, row and column
 ```
 <div class="row">
