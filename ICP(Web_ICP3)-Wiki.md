@@ -73,6 +73,11 @@ const onclick = ({currentTarget}) => {
 
 ### Code Snippets
 * https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP3/Source/Task%202
+
+```
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
 * Use of container, row and column
 ```
 <div class="row">
