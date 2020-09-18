@@ -39,5 +39,8 @@ function unDo() {
 ```
 
 ### Task 2
+<img src="https://i.imgur.com/LUSdhyH.png" width="75%">
+<img src="https://i.imgur.com/74DsZSe.png" width="75%">
+<img src="https://i.imgur.com/MwROJsf.png" width="75%">
 
 ### Code Snippets
