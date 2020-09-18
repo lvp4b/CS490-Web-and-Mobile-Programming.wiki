@@ -1,4 +1,5 @@
 ## Overview
+Introduction into object-oriented JavaScript and jQuery
 
 ## Task 1 (Hover Image)
 ### For task 1, Use JavaScript to complete the task
