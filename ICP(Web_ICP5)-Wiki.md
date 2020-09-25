@@ -1,12 +1,18 @@
 ## Overview
 Introduction into Angular, Components, and Two-way data binding
+* Angular CLI Installation https://cli.angular.io/
+* Node.JS https://nodejs.org/en/
+
+* To run application, navigate through source folder in command prompt and run ng-serve
+* Application will open browser to http://localhost:4200/ where you can view page
 
 ## Task 1 (To-do application)
 * Implement a to-do web page application using Angular elements.
 
 ## Task 2 (GitHub User Finder)
-* Implement a count down timer
+* Implement a count-down timer
   * display months, day, hours, minutes, and seconds to a user-entered event.
+* Create separate components, template, and CSS file for Task 2 (keep it clean)
 
 * Combine both task into single applications
 
@@ -39,3 +45,10 @@ Introduction into Angular, Components, and Two-way data binding
 * Count down timer will display time according to date/time entered
 
 <img src="https://i.imgur.com/YUvLsYP.png" width="75%">
+
+## Source
+* https://nodejs.org/en/
+* https://cli.angular.io/
+* Source code provided lesson
+* https://angular.io/cli/serve
+* https://docs.angularjs.org/api/ng/directive/ngIf
