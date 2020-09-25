@@ -1,5 +1,5 @@
 ## Overview
-Introduction into Angular, Components, Two-way data binding
+Introduction into Angular, Components, and Two-way data binding
 
 ## Task 1 (To-do application)
 * Implement a to-do web page application using Angular elements.
@@ -14,7 +14,7 @@ Introduction into Angular, Components, Two-way data binding
 * https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP5
 
 ## Screenshot
-### Task 1 and 2 combined on single page
+## Task 1
 <img src="https://i.imgur.com/kWqe1AU.png" width="75%">
 
 ### Adding/ Submitting new item to To-Do List
@@ -29,7 +29,7 @@ Introduction into Angular, Components, Two-way data binding
 
 <img src="https://i.imgur.com/zlJf5Ln.png" width="75%">
 
-### Task 2
+## Task 2
 ### Countdown Timer with User's event input
 
 <img src="https://i.imgur.com/YUvLsYP.png" width="75%">
