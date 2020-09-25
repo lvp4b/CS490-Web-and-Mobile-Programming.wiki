@@ -18,6 +18,7 @@ Introduction into Angular, Components, and Two-way data binding
 
 ## GitHub Repository
 * https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP5
+* (Source folder) https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP5/source/ToDoICP/src/app
 
 ## Screenshot
 ## Task 1
