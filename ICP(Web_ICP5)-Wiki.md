@@ -45,7 +45,7 @@ Introduction into Angular, Components, and Two-way data binding
 * User can select date and time
 * Count down timer will display time according to date/time entered
 
-<img src="https://i.imgur.com/YUvLsYP.png" width="75%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP5/documentation/datepicker.png?raw=true" width="75%">
 
 ## Source
 * https://nodejs.org/en/
