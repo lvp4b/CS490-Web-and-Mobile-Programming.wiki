@@ -12,13 +12,13 @@ We will be using 2 APIs called Foursquare and EDAMAM in our application.
 * To run application, navigate through source folder in command prompt and run ng-serve
 * Application will open browser to http://localhost:4200/ where you can view page
 
-## Task 1 
+## Task 1
+* Create another application in Angular using EDAMAM API to search and display recipes
+  * UI displays recipes name, serving size, calories, diet type, and list of ingredients
+
+## Task 2 
 * Create an application in Angular using Foursquare API to display nearby restaurants
   * UI displays restaurant name, location and link to map
-
-## Task 2
-* Create another application in Angular using EDEMAM API to search and display recipes
-  * UI displays recipes name, serving size, calories, diet type, and list of ingredients
 
 ## GitHub Repository
 * https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP6/Source
