@@ -21,6 +21,7 @@ We will be using 2 APIs called Foursquare and EDAMAM in our application.
   * UI displays recipes name, serving size, calories, diet type, and list of ingredients
 
 ## GitHub Repository
+* https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP6/Source
 
 ## Screenshot
 ## Task 1
