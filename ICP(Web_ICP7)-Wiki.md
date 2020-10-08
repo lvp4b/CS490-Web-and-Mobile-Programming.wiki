@@ -62,6 +62,15 @@ export class BookEditComponent implements OnInit {
   }
 }
 ```
+* in book.js
+```
+router.put('/:id', function (req, res, next) {
+  Book.findByIdAndUpdate(req.params.id, req.body, {},function (err, post) {
+    if (err) return next(err);
+    res.json(post);
+  });
+});
+```
 
 * Editing book description will update data in database
 <img src="" width="75%">
@@ -83,6 +92,16 @@ export class BookEditComponent implements OnInit {
         }
       );
   }
+```
+
+* in book.js
+```
+router.delete('/:id', function (req, res, next) {
+  Book.findByIdAndDelete(req.params.id, req.body,function (err, post) {
+    if (err) return next(err);
+    res.json(post);
+  });
+});
 ```
 
 
