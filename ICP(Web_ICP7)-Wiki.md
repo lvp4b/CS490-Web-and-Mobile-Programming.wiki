@@ -12,19 +12,27 @@ Introduction to MEAN stack
   * (I modified some of the code to work with my functions)
 
 ## GitHub Repository
+* https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Web_ICP7/Source
 
 ## Screenshot
 ## Task 1
 * Main page displaying list of books in database 
-<img src="" width="75%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/main.png?raw=true" width="75%">
 
 * Add/Create book description
-<img src="" width="75%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/create.png?raw=true" width="75%">
 
 * Edit book description
-<img src="" width="75%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/bookdetail2.png?raw=true" width="75%">
+
+* Edit/Update publisher year
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/book-edit-year.png?raw=true" width="75%">
+
+* Updated view
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/book-edit-view-change.png?raw=true" width="75%">
 
 * Code Snippet (Edit function)
+
 ```
 export class BookEditComponent implements OnInit {
 
@@ -62,7 +70,9 @@ export class BookEditComponent implements OnInit {
   }
 }
 ```
+
 * in book.js
+
 ```
 router.put('/:id', function (req, res, next) {
   Book.findByIdAndUpdate(req.params.id, req.body, {},function (err, post) {
@@ -73,15 +83,22 @@ router.put('/:id', function (req, res, next) {
 ```
 
 * Editing book description will update data in database
-<img src="" width="75%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/deb-update.png?raw=true" width="75%">
 
 * Delete book from database
 <img src="" width="75%">
 
 * Item from list is deleted in database
-<img src="" width="75%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/view-update.png?raw=true" width="75%">
+
+* Before deleting item from database
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/db-before-update.png?raw=true" width="75%">
+
+* After deleting item from database
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Web_ICP7/Documentation/deb-update.png?raw=true" width="75%">
 
 * Code Snippet (Delete function)
+
 ```
  deleteBook(id) {
     this.api.deleteBook(id)
@@ -95,6 +112,7 @@ router.put('/:id', function (req, res, next) {
 ```
 
 * in book.js
+
 ```
 router.delete('/:id', function (req, res, next) {
   Book.findByIdAndDelete(req.params.id, req.body,function (err, post) {
@@ -103,7 +121,6 @@ router.delete('/:id', function (req, res, next) {
   });
 });
 ```
-
 
 ## Source
 * https://nodejs.org/en/
