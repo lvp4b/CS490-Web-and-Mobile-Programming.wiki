@@ -5,7 +5,10 @@ Introduction to mobile development using Android Studio
 * Install Java Development Kit (JDK) http://java.oracle.com/
 
 ** Note **
-* I had some problems using certain Emulator (Could be due to computer specs, so I had to use API 29 or lower and android operating system)
+* I had some problems using certain Emulator
+  * (Could be due to computer specs, so I had to use API 29 or lower and android operating system)
+  * Used an Android phone
+    * If you use an Android device, you will have to use developer mode in order to do USB debugging and such
 * Latest Android Studio version is slower than previous version I used.
 
 ## Task 1
