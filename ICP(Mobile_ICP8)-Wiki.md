@@ -90,6 +90,7 @@ public class ViewActivity extends AppCompatActivity {
 
 * Welcome screen with logout button
 <img src="https://i.imgur.com/AJgsunp.png" width="20%">
+
 * Ask user if they want to logout
 <img src="https://i.imgur.com/onmKmbc.png" width="20%">
 
