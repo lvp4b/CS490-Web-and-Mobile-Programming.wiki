@@ -13,7 +13,7 @@ Introduction to mobile development using Android Studio
     * When user clicked the button, it will navigate the user back to the login screen
 
 ## GitHub Repository
-* 
+* https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Mobile_ICP8/Source/LoginApplication
 
 ## Screenshot
 ## Task 1
