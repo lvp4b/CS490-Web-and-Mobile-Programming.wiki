@@ -23,40 +23,91 @@ Android development with JSON data from APIs, parsing JSON data, error handling,
 * 
 
 ## Screenshot
-## Task 1
+## Task 1 
 
-*
-<img src="" width="20%">
+* Main activity should display a list of information about earthquakes
 
-*
-<img src="" width="20%">
+<img src="https://i.imgur.com/s7xWcKl.png" width="20%">
 
-### Code Snippet
+## Task 2
 
-```
-```
+* Clicking on any information will direct user to USGS webpage containing more information
 
-*
-<img src="" width="20%">
+<img src="https://i.imgur.com/dcXSIXX.png" width="20%">
 
-### Code Snippets
-```
-```
-### Code Snippets 
+### Code Snippets (EarthquakeActivity file)
+
+* TODO: 4. Create a new intent to view the earthquake URI.Send the intent to launch a new activity
 
 ```
+Intent intent = new Intent(Intent.ACTION_VIEW);
+intent.setData(earthquakeUri);
+startActivity(intent);
 ```
 
-*
-<img src="" width="20%">
+### Code Snippets (EarthquakeActivity file)
 
-### Code Snippets
+* TODO: 1. Create a URL from the requestUrl string and make a GET request to it
+* TODO: 2. Read from the Url Connection and store it as a string(jsonResponse)
+* TODO: 3. Parse the jsonResponse string obtained in step 2 above into JSONObject to extract the values of
+                        "mag","place","time","url"for every earth quake and create corresponding Earthquake objects with them
+                        Add each earthquake object to the list(earthquakes) and return it.
+
+* Return the list of earthquakes
 
 ```
+    public static List<Earthquake> fetchEarthquakeData2(String requestUrl) {
+        // An empty ArrayList that we can start adding earthquakes to
+        List<Earthquake> earthquakes = new ArrayList<>();
+        
+        // URL object to store the url for a given string
+        URL url;
+        try {
+            url = new URL(requestUrl);
+            HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+            connection.setRequestMethod("GET");
+            connection.setRequestProperty("Accept", "application/json");
+
+            if (connection.getResponseCode() != 200) {
+                throw new IOException("Http error code: " + connection.getResponseCode());
+            }
+
+            try (InputStream stream = connection.getInputStream();
+                 InputStreamReader reader = new InputStreamReader(stream);
+                 BufferedReader buffer = new BufferedReader(reader)) {
+                StringBuilder builder = new StringBuilder();
+
+                String line;
+                while ((line = buffer.readLine()) != null){
+                    builder.append(line).append(System.lineSeparator());
+                }
+
+                JSONArray array = new JSONObject(builder.toString()).getJSONArray("features");
+                for (int i = 0; i != array.length(); i++) {
+                    JSONObject object = array.getJSONObject(i).getJSONObject("properties");
+                    earthquakes.add(new Earthquake(object.getDouble("mag"),
+                            object.getString("place"),
+                            object.getLong("time"),
+                            object.getString("url")));
+                }
+            } catch (JSONException e) {
+                Log.e(LOG_TAG, "Error parsing JSON array: " + e);
+            }
+
+            connection.disconnect();
+        } catch (MalformedURLException e) {
+            Log.e(LOG_TAG, "Error creating Url: " + e);
+        } catch (IOException e) {
+            Log.e(LOG_TAG, "Exception:  ", e);
+        } catch (Exception e) {
+            Log.e(LOG_TAG, "Exception:  ", e);
+        }
+        
+        // Return the list of earthquakes
+        return earthquakes;
+    }
 ```
 
-*
-<img src="" width="20%">
 
 ## Source
 * https://developer.android.com/studio/index.html
