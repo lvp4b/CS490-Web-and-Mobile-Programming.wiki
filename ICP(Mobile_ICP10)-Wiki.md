@@ -20,7 +20,7 @@ Android development with JSON data from APIs, parsing JSON data, error handling,
 * Follow all the TODO instructions in the file given by course/professor
 
 ## GitHub Repository
-* 
+* https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Mobile_ICP10
 
 ## Screenshot
 ## Task 1 
