@@ -1,9 +1,9 @@
 ## Overview
 Access different hardware components such as location, camera, microphone, and etc. on Android system.
 
-
 * Install Android Studio https://developer.android.com/studio/index.html
 * Install Java Development Kit (JDK) http://java.oracle.com/
+* Google Map API
 
 ## Task (Source code provided)
 * Update the given source code provided by the instructor or lesson
@@ -13,31 +13,26 @@ Access different hardware components such as location, camera, microphone, and e
 * Modify the class StorageActivity to store and display inputs
 
 ## GitHub Repository
-
+* https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/tree/master/Mobile_ICP11/Source/ICP_11
 
 ## Screenshot
-## 
 
-*
+* Location using Google Map API
 
-<img src="" width="20%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP11/Documentation/location.png?raw=true" width="20%">
 
-## 
+* Open camera view in emulator
 
-*
-<img src="" width="20%">
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP11/Documentation/camera.png?raw=true" width="20%">
 
-### Code Snippets ()
+* Photo capture view in emulator
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP11/Documentation/cameracapture.png?raw=true" width="20%">
 
-*
+* Voice recorder and playback screen
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP11/Documentation/Audio.png?raw=true" width="20%">
 
-```
-```
-
-### Code Snippets ()
-
-```
-```
+* Storage with save and open button. Open button will display text saved at bottom
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP11/Documentation/storage.png?raw=true" width="20%">
 
 
 ## Source
