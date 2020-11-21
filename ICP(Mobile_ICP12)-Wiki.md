@@ -35,6 +35,9 @@ Firebase (Complete):
 
 <img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP12/Documentation/profile%20screen.png?raw=true" width="20%">
 
+* Delete feature
+<img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP12/Documentation/delete-db.png?raw=true">
+
 * Return to main screen after logging out
 <img src="https://github.com/lvp4b/CS490-Web-and-Mobile-Programming/blob/master/Mobile_ICP12/Documentation/logout.png?raw=true" width="20%">
 
